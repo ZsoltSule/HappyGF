@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beba</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Welcome to Beba world</h1>
+
+    <h1 id="question">Do you want to make Beba happy?</h1>
+
+    <div class="buttons" id="buttons">
+        <button class="yes" id="yesBtn">Yes 💖</button>
+        <button class="no" id="noBtn">No 😈</button>
+    </div>
+
+    <div class="progress-container">
+        <span>Beba happiness</span>
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+    </div>
+
+    <div class="center-wrapper">
+        <img class="start" src="pics/beba1.jpg" height="200">
+    </div>
+
+    <div class="choices" id="choicesContainer" style="display:none;">
+
+        <div id="choices1">
+            <h2>Choose a Boyfriend 💕</h2>
+            <img src="pics/beba2.jpg" class="choice-img" data-choice="bad">
+            <img src="pics/beba3.jpg" class="choice-img" data-choice="good">
+            <div id="result1"></div>
+        </div>
+
+        <div id="choices2" style="display:none;">
+            <h2>Choose a Gift 🎁</h2>
+            <img src="pics/beba4.jpg" class="choice2-img" data-choice="good">
+            <img src="pics/beba5.jpg" class="choice2-img" data-choice="good">
+            <div id="result2"></div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
